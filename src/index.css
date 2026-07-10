@@ -1,0 +1,64 @@
+/* Design tokens + light reset. Component styles live in CSS Modules. */
+:root {
+  --color-bg: #f4f5f7;
+  --color-surface: #ffffff;
+  --color-border: #e2e4e9;
+  --color-text: #172b4d;
+  --color-text-muted: #5e6c84;
+  --color-primary: #0052cc;
+  --color-primary-hover: #0747a6;
+  --color-danger: #de350b;
+
+  --priority-low: #36b37e;
+  --priority-medium: #ff991f;
+  --priority-high: #de350b;
+
+  --radius: 8px;
+  --shadow-sm: 0 1px 2px rgba(9, 30, 66, 0.12);
+  --shadow-md: 0 4px 12px rgba(9, 30, 66, 0.15);
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica,
+    Arial, sans-serif;
+  color: var(--color-text);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--color-bg);
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+/* Visible keyboard focus for accessibility. */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
